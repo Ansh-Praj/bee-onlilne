@@ -1,0 +1,194 @@
+/* Services.css */
+
+.offer-section {
+  background-color: #ECEEF9; /* Light blue-gray background matching the image */
+  padding: 100px 0;
+  overflow: hidden; /* Prevents tilted cards from causing horizontal scroll */
+}
+
+.offer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* --- Intro Block --- */
+.offer-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-right: 20px;
+  margin-bottom: 24px;
+}
+
+.offer-title {
+  font-size: 46px;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.highlight-text {
+  position: relative;
+  display: inline-block;
+}
+
+.underline-svg {
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+.offer-description {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4b5563;
+  margin-bottom: 32px;
+}
+
+.talk-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #fdb813; /* Primary yellow */
+  color: #111827;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.talk-btn:hover {
+  background-color: #e5a50e;
+  transform: translateY(-2px);
+}
+
+/* --- Card Styles --- */
+.offer-card {
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.02);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Bouncy transition */
+  transform-origin: center;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.icon-wrapper {
+  background-color: #f1f5f9; /* Light gray-blue */
+  color: #334155;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.card-text {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4b5563;
+  margin-bottom: 32px;
+  flex-grow: 1;
+}
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+  text-decoration: none;
+  margin-top: auto;
+}
+
+/* --- Interactive Hover State (Yellow & Tilt) --- */
+.offer-card:hover {
+  background-color: #fdb813;
+  transform: rotate(-3deg) scale(1.02);
+  box-shadow: 0 20px 25px -5px rgba(253, 184, 19, 0.3);
+}
+
+/* Change icon background on hover to match contrast */
+.offer-card:hover .icon-wrapper {
+  background-color: rgba(0, 0, 0, 0.1); 
+  color: #111827;
+}
+
+.offer-card:hover .card-text {
+  color: #27272a; /* Slightly darker text for readability on yellow */
+}
+
+
+/* --- Responsive Media Queries --- */
+
+/* Tablet Landscape & Small Desktop */
+@media (max-width: 1024px) {
+  .offer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .offer-intro {
+    grid-column: span 2; /* Make the intro take full width on tablet */
+    max-width: 600px;
+  }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+  .offer-section {
+    padding: 60px 0;
+  }
+
+  .offer-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .offer-intro {
+    grid-column: span 1;
+  }
+
+  .offer-title {
+    font-size: 36px;
+  }
+
+  .offer-card {
+    padding: 28px 24px;
+  }
+  
+  /* Reduce the tilt effect slightly for mobile so it doesn't overflow */
+  .offer-card:hover {
+    transform: rotate(-2deg) scale(1.01);
+  }
+}

@@ -1,0 +1,233 @@
+/* Partners.css */
+
+.partners-section {
+  background-color: #ffffff;
+  padding: 80px 0;
+}
+
+.partners-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 80px; /* Space between the two sections */
+}
+
+.partners-block {
+  text-align: center;
+}
+
+/* --- Typography --- */
+.partners-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 40px;
+}
+
+.highlight-yellow {
+  color: #fdb813;
+}
+
+.tools-title {
+  font-size: 32px;
+  color: #27272a;
+}
+
+/* --- Flex Layouts --- */
+.tech-partners-scroll {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.tools-scroll {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto; /* Center the grid within the block */
+}
+
+/* --- Card Styles --- */
+.tech-card, .tool-card {
+  background: #ffffff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Technology Partners cards have a slightly warmer/yellowish border and shadow */
+.tech-card {
+  height: 140px;
+  border: 1px solid rgba(253, 184, 19, .5); /* Very subtle yellow border */
+  /* box-shadow: 0 10px 30px rgba(253, 184, 19, 0.05); */
+}
+
+.tech-card:hover {
+  transform: translateY(-4px);
+  /* box-shadow: 0 15px 35px rgba(253, 184, 19, 0.1); */
+}
+
+/* Tools cards have a standard neutral shadow */
+.tool-card {
+  height: 90px;
+  border: 1px solid #f3f4f6;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.tool-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Logo Wrappers & Branding --- */
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  
+}
+
+.column-layout {
+  flex-direction: column;
+  gap: 8px;
+}
+
+.brand-icon {
+  object-fit: contain;
+}
+
+.large-icon {
+  height: 74px;
+  /* max-width: 80px; */
+}
+
+.column-layout .large-icon {
+  height: 44px;
+}
+/* 
+.small-icon {
+  height: 64px;
+} */
+
+.brand-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #374151;
+  letter-spacing: -0.5px;
+}
+
+.tool-text {
+  font-size: 18px;
+}
+
+.column-layout .brand-text {
+  font-size: 15px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* --- Responsive Media Queries --- */
+
+@media (max-width: 1024px) {
+  .tech-partners-scroll {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .tools-scroll {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .partners-section {
+    padding: 60px 0;
+  }
+
+  .partners-container {
+    gap: 60px;
+  }
+
+  .partners-title {
+    font-size: 28px;
+    margin-bottom: 32px;
+  }
+
+  .tools-title {
+    font-size: 24px;
+  }
+
+  .tech-partners-scroll {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .tech-partners-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tech-card {
+    min-width: 140px;
+    height: 120px;
+    scroll-snap-align: start;
+  }
+
+  .tools-scroll {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 8px;
+    max-width: none;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .tools-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .tool-card {
+    min-width: 120px;
+    scroll-snap-align: start;
+  }
+}
+
+@media (max-width: 480px) {
+  .tech-partners-scroll {
+    gap: 12px;
+  }
+
+  .tools-scroll {
+    gap: 12px;
+  }
+  
+  .brand-text {
+    font-size: 16px;
+  }
+  
+  .tool-text {
+    font-size: 15px;
+  }
+  
+  .large-icon {
+    height: 64px;
+  }
+  
+  .small-icon {
+    height: 20px;
+  }
+}

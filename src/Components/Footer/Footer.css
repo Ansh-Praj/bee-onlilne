@@ -1,0 +1,385 @@
+/* FooterSection.css */
+
+.footer-wrapper {
+  position: relative;
+  background-color: #010522;
+  margin-top: 250px;
+}
+
+/* --- Overlapping CTA Banner --- */
+.cta-overlap-container {
+  position: absolute;
+  top: -200px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0 24px;
+  z-index: 10;
+}
+
+.cta-card {
+  background-color: #fdb813;
+  width: 100%;
+  max-width: 1380px;
+  border-radius: 32px;
+  padding: 60px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.decor-plus {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 60px;
+  font-weight: 300;
+  user-select: none;
+}
+
+.plus-left {
+  top: 40%;
+  left: 10%;
+  transform: rotate(15deg);
+}
+
+.plus-right {
+  top: 30%;
+  right: 12%;
+  transform: rotate(45deg);
+}
+
+.cta-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #060b19;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.cta-subtitle {
+  font-size: 16px;
+  color: #1f2937;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.cta-features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #060b19;
+}
+
+.feature-icon {
+  opacity: 0.8;
+}
+
+.cta-btn {
+  background-color: #060b19;
+  color: #ffffff;
+  border: none;
+  padding: 16px 32px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.cta-btn:hover {
+  background-color: #111827;
+  transform: translateY(-2px);
+}
+
+/* --- Main Dark Footer --- */
+.site-footer {
+  padding-top: 280px; /* Padding to push content below the overlapping banner */
+  padding-bottom: 40px;
+  color: #e5e7eb;
+}
+
+.footer-container {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+/* Brand Column */
+.brand-col {
+  padding-right: 20px;
+}
+
+.footer-logo {
+  width: 200px;
+  height: auto;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.footer-logo img {
+  width: 100%;
+  height: auto;
+}
+
+.logo-icon-sub {
+  display: inline-block;
+  position: relative;
+  /* Approximating the styled 'o' in the logo */
+}
+
+.logo-tagline {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-top: 4px;
+  margin-left: 2px;
+}
+
+.brand-desc {
+  font-size: 14px;
+  color: #9ca3af;
+  line-height: 1.7;
+  margin-bottom: 24px;
+}
+
+.social-links {
+  display: flex;
+  gap: 16px;
+}
+
+.social-links a {
+  color: #ffffff;
+  width: 20px;
+  height: 20px;
+  transition: color 0.3s ease, transform 0.2s ease;
+  display: inline-flex;
+}
+
+.social-links a:hover {
+  color: #fdb813;
+  transform: translateY(-2px);
+}
+
+/* Links Columns */
+.footer-heading {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 24px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-links a {
+  color: #d1d5db;
+  text-decoration: none;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #fdb813;
+}
+
+/* Subscribe Column */
+.subscribe-form {
+  display: flex;
+  margin-bottom: 16px;
+}
+
+.subscribe-form input {
+  flex: 1;
+  padding: 14px 16px;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  outline: none;
+  font-size: 14px;
+  color: #111827;
+}
+
+.subscribe-form button {
+  background-color: #fdb813;
+  color: #060b19;
+  border: none;
+  padding: 0 20px;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.subscribe-form button:hover {
+  background-color: #e5a50e;
+}
+
+/* Custom Checkbox */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #9ca3af;
+  cursor: pointer;
+  position: relative;
+}
+
+.checkbox-label input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+
+.checkmark {
+  height: 16px;
+  width: 16px;
+  background-color: transparent;
+  border: 1.5px solid #9ca3af;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkbox-label input:checked ~ .checkmark {
+  background-color: #9ca3af;
+}
+
+.checkbox-label input:checked ~ .checkmark:after {
+  content: "";
+  display: block;
+  width: 4px;
+  height: 8px;
+  border: solid #060b19;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  margin-bottom: 2px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.copyright {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.address {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 14px;
+  color: #9ca3af;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.address-icon {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+/* --- Responsive Layout --- */
+@media (max-width: 1024px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 40px;
+  }
+  
+  .brand-col {
+    grid-column: span 2;
+    max-width: 600px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-wrapper {
+    margin-top: 150px;
+  }
+
+  .footer-container {
+    padding: 64px 24px 0 24px;
+  }
+
+  .cta-overlap-container {
+    top: -120px;
+  }
+
+  .cta-card {
+    padding: 40px 24px;
+  }
+
+  .cta-title {
+    font-size: 32px;
+  }
+
+  .cta-features {
+    display: block;
+    margin-inline: auto;
+    width: fit-content;
+  }
+
+  .feature-item {
+    margin-bottom: 12px;
+  }
+
+  .site-footer {
+    padding-top: 280px; /* Adjusted to fit taller stacked mobile CTA card */
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .brand-col {
+    grid-column: span 1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 144px 24px 0 24px;
+  }
+}

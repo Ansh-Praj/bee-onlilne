@@ -1,0 +1,162 @@
+/* Impact.css */
+
+.impact-section {
+  background-color: #f1f5f9; /* Light blueish-gray to match design */
+  background: linear-gradient(#E0EBF9 0%, #ffffff 100%);
+  padding: 80px 0;
+  overflow: hidden; /* Prevent horizontal scroll on the document body */
+}
+
+.impact-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* --- Header Styles --- */
+.impact-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 48px;
+}
+
+.impact-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+}
+
+.highlight-text {
+  position: relative;
+  display: inline-block;
+}
+
+.impact-underline-svg {
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+
+.impact-subtitle {
+  font-size: 16px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 8px; /* Align visually with the title text */
+}
+
+/* --- Carousel Styles --- */
+.impact-carousel-wrapper {
+  /* This wrapper helps maintain alignment with the main container 
+     while allowing the scroll area to bleed to the edges */
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.impact-carousel {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding: 10px 24px 40px 24px; /* Padding bottom for box-shadows */
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Hide native scrollbar for a cleaner look */
+.impact-carousel::-webkit-scrollbar {
+  display: none;
+}
+.impact-carousel {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* --- Card Styles --- */
+.impact-card {
+  flex: 0 0 auto; /* Prevent shrinking */
+  width: 280px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  scroll-snap-align: start;
+  border: 1px solid #f3f4f6;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.impact-card-image {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+}
+
+.impact-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.impact-card-content {
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+/* Small outline circle indicator */
+.circle-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid #6b7280;
+  margin-top: 6px; /* Align with text */
+  flex-shrink: 0;
+}
+
+.impact-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #4b5563;
+  line-height: 1.4;
+  margin: 0;
+}
+
+/* --- Responsive Media Queries --- */
+@media (max-width: 768px) {
+  .impact-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 32px;
+  }
+
+  .impact-carousel {
+    flex-direction: column;
+  }
+
+  .impact-title {
+    font-size: 32px;
+  }
+  
+  .impact-subtitle {
+    font-size: 15px;
+    margin-bottom: 0;
+  }
+
+  .impact-card {
+    width: 100%;
+    height: 300px;
+  }
+}
